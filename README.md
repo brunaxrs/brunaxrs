@@ -13,7 +13,7 @@
 
 ---
 
-## whoami
+## who am i?
 
 Sou a **Bruna**, desenvolvedora júnior focada em **sites e aplicativos responsivos** para web e dispositivos móveis. Gosto de transformar ideias em interfaces claras, modernas e fáceis de usar, do protótipo no Figma até o código.
 
