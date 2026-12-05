@@ -17,7 +17,7 @@
 
 Sou a **Bruna**, desenvolvedora júnior focada em **sites e aplicativos responsivos** para web e dispositivos móveis. Gosto de transformar ideias em interfaces claras, modernas e fáceis de usar, do protótipo no Figma até o código.
 
-Atualmente estudo **(seu curso e instituição)** e estou **aberta a oportunidades** de estágio e vaga júnior na área de tecnologia.
+Atualmente estudo Técnologia da Informação na QI Faculdades e Escola Técnica e estou **aberta a oportunidades** de estágio e vaga júnior na área de tecnologia.
 
 ---
 
@@ -34,13 +34,8 @@ Atualmente estudo **(seu curso e instituição)** e estou **aberta a oportunidad
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | 🐾 [**PetViva**](https://github.com/brunaprado542-sys/petviva-landing) · [ver no ar](https://brunaprado542-sys.github.io/petviva-landing/) | Landing page responsiva de pet shop com serviços de banho e tosa, formulário de captação de leads e botão de WhatsApp | HTML, CSS, JavaScript, Figma |
-| 🚗 **AutoCare** | Sistema web para gestão de oficina mecânica | (tecnologias) |
-| 📚 **StudyFlow** | (descrição) | (tecnologias) |
-| 🎵 **Louvor Scale** | (descrição) | (tecnologias) |
-
-> Troque os textos entre parênteses e adicione o link de cada repositório, como no PetViva.
-
----
+| 🚗 **AutoCare** | Sistema web para gestão de oficina mecânica, com cadastro e gerenciamento de clientes, veículos, peças e ordens de serviçoa | HTML, CSS, JavaScript, Node.js, Express, EJS, MySQL |
+| 📚 **StudyFlow** | Aplicativo de organização de estudos, desenvolvido para auxiliar no planejamento de tarefas e na produtividade dos estudantes | Flutter, Dart, banco de dados local |
 
 ## 📊 GitHub Stats
 
