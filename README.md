@@ -24,7 +24,7 @@ Atualmente estudo Técnologia da Informação na QI Faculdades e Escola Técnica
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,figma,git,github,vscode&theme=dark" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,figma,git,github,vscode&theme=dark" alt="Tecnologias" />
 </p>
 
 ---
@@ -34,21 +34,9 @@ Atualmente estudo Técnologia da Informação na QI Faculdades e Escola Técnica
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | 🐾 [**PetViva**](https://github.com/brunaprado542-sys/petviva-landing) · [ver no ar](https://brunaprado542-sys.github.io/petviva-landing/) | Landing page responsiva de pet shop com serviços de banho e tosa, formulário de captação de leads e botão de WhatsApp | HTML, CSS, JavaScript, Figma |
-| 🚗 **AutoCare** | Sistema web para gestão de oficina mecânica, com cadastro e gerenciamento de clientes, veículos, peças e ordens de serviçoa | HTML, CSS, JavaScript, Node.js, Express, EJS, MySQL |
+| 🚗 **AutoCare** | Sistema web para gestão de oficina mecânica, com cadastro e gerenciamento de clientes, veículos, peças e ordens de serviço | HTML, CSS, JavaScript, Node.js, Express, EJS, MySQL |
 | 📚 **StudyFlow** | Aplicativo de organização de estudos, desenvolvido para auxiliar no planejamento de tarefas e na produtividade dos estudantes | Flutter, Dart, banco de dados local |
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brunaprado542-sys&show_icons=true&theme=radical&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunaprado542-sys&layout=compact&theme=radical&hide_border=true" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=brunaprado542-sys&theme=radical&hide_border=true" alt="Sequência de contribuições" />
-</p>
-
----
 
 ## 📫 Vamos conversar?
 
