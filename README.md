@@ -4,7 +4,7 @@
 <h1 align="center">Bruna Prado</h1>
 
 <p align="center">
-  <b>Desenvolvedora Web & Mobile Júnior</b> · Interfaces responsivas
+  <b>Junior Web & Mobile Developer</b> · Responsive interfaces
 </p>
 
 <p align="center">
@@ -15,34 +15,34 @@
 
 ## who am i?
 
-Sou a **Bruna**, desenvolvedora júnior focada em **sites e aplicativos responsivos** para web e dispositivos móveis. Gosto de transformar ideias em interfaces claras, modernas e fáceis de usar, do protótipo no Figma até o código.
+I'm **Bruna**, a junior developer focused on **responsive websites and apps** for web and mobile devices. I enjoy turning ideas into clear, modern, easy-to-use interfaces, from the Figma prototype all the way to code.
 
-Atualmente estudo Técnologia da Informação na QI Faculdades e Escola Técnica e estou **aberta a oportunidades** de estágio e vaga júnior na área de tecnologia.
+I'm currently studying Information Technology at QI Faculdades e Escola Técnica and I'm **open to opportunities** for internships and junior positions in tech.
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,figma,git,github,vscode&theme=dark" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mysql,figma,git,github,vscode&theme=dark" alt="Tech stack" />
 </p>
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 |---|---|---|
-| 🐾 [**PetViva**](https://github.com/brunaprado542-sys/petviva-landing) · [ver no ar](https://brunaprado542-sys.github.io/petviva-landing/) | Landing page responsiva de pet shop com serviços de banho e tosa, formulário de captação de leads e botão de WhatsApp | HTML, CSS, JavaScript, Figma |
-| 🚗 **AutoCare** | Sistema web para gestão de oficina mecânica, com cadastro e gerenciamento de clientes, veículos, peças e ordens de serviço | HTML, CSS, JavaScript, Node.js, Express, EJS, MySQL |
-| 📚 **StudyFlow** | Aplicativo de organização de estudos, desenvolvido para auxiliar no planejamento de tarefas e na produtividade dos estudantes | Flutter, Dart, banco de dados local |
+| 🐾 [**PetViva**](https://github.com/brunaprado542-sys/petviva-landing) · [live demo](https://brunaprado542-sys.github.io/petviva-landing/) | Responsive landing page for a pet shop, featuring grooming services, a lead capture form, and a WhatsApp button | HTML, CSS, JavaScript, Figma |
+| 🚗 **AutoCare** | Web system for auto repair shop management, with registration and management of customers, vehicles, parts, and service orders | HTML, CSS, JavaScript, Node.js, Express, EJS, MySQL |
+| 📚 **StudyFlow** | Study organization app designed to help students plan their tasks and boost productivity | Flutter, Dart, local database |
 
 
-## 📫 Vamos conversar?
+## 📫 Let's talk!
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bruna-prado-398545288/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:brunaprado542@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="mailto:brunaprado542@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center"><i>let's build something. 🐾</i></p>
